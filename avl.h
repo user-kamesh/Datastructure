@@ -293,6 +293,7 @@ private:
             return;
 
         alternate(tr->left, count);
+        
 
         if (count % 2 == 0)
         {
